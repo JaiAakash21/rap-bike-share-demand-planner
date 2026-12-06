@@ -1,0 +1,3 @@
+data/hour.csv -text
+runs/** -text
+*.mp4 binary
