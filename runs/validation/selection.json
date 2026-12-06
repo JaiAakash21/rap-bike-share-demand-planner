@@ -1,0 +1,144 @@
+{
+  "selected": "Gradient boosting",
+  "config": {
+    "days": 365,
+    "depth": 3,
+    "extended": true
+  },
+  "tuning": [
+    {
+      "model": "Last week",
+      "MAE": 80.35074626865672,
+      "RMSE": 126.80355590851849,
+      "observed": 670,
+      "folds": [
+        59.85671641791045,
+        100.84477611940298
+      ],
+      "seconds": 0.7856487000826746
+    },
+    {
+      "model": "Seasonal autoregression",
+      "MAE": 61.084938061086156,
+      "RMSE": 96.0868793146142,
+      "observed": 670,
+      "folds": [
+        50.40562189586408,
+        71.76425422630824
+      ],
+      "seconds": 0.6873387000523508
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 180,
+      "depth": 3,
+      "extended": false,
+      "MAE": 66.69057377337143,
+      "RMSE": 101.38111895257987,
+      "observed": 670,
+      "folds": [
+        56.363006235569294,
+        77.01814131117357
+      ],
+      "seconds": 5.455707299988717
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 180,
+      "depth": 3,
+      "extended": true,
+      "MAE": 51.58982914332694,
+      "RMSE": 82.95075556055139,
+      "observed": 670,
+      "folds": [
+        43.11904492818549,
+        60.060613358468395
+      ],
+      "seconds": 0.858802399947308
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 180,
+      "depth": 6,
+      "extended": false,
+      "MAE": 58.13543891687037,
+      "RMSE": 91.14069692555321,
+      "observed": 670,
+      "folds": [
+        46.81228865687547,
+        69.45858917686525
+      ],
+      "seconds": 1.26329849998001
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 180,
+      "depth": 6,
+      "extended": true,
+      "MAE": 51.668693616150755,
+      "RMSE": 85.77285443771561,
+      "observed": 670,
+      "folds": [
+        42.80277239734941,
+        60.53461483495209
+      ],
+      "seconds": 1.3193653000053018
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 365,
+      "depth": 3,
+      "extended": false,
+      "MAE": 66.16116281948175,
+      "RMSE": 100.57280195586452,
+      "observed": 670,
+      "folds": [
+        58.36869270393335,
+        73.95363293503016
+      ],
+      "seconds": 0.9321705000475049
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 365,
+      "depth": 3,
+      "extended": true,
+      "MAE": 50.03414294043928,
+      "RMSE": 83.17425987530244,
+      "observed": 670,
+      "folds": [
+        42.30833266021596,
+        57.75995322066259
+      ],
+      "seconds": 0.9733617999590933
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 365,
+      "depth": 6,
+      "extended": false,
+      "MAE": 58.40515790088741,
+      "RMSE": 90.4305113030591,
+      "observed": 670,
+      "folds": [
+        53.59431914885735,
+        63.215996652917475
+      ],
+      "seconds": 1.859227600041777
+    },
+    {
+      "model": "Gradient boosting",
+      "days": 365,
+      "depth": 6,
+      "extended": true,
+      "MAE": 51.602225822945975,
+      "RMSE": 86.32901858409252,
+      "observed": 670,
+      "folds": [
+        46.638651967933086,
+        56.565799677958864
+      ],
+      "seconds": 2.121525900089182
+    }
+  ]
+}

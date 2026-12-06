@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "data_sha256": "e03de4ee4ef4dc376ac6e04bf829673c6269e8eba5c60fa121640fa2f829504f",
+  "files": {
+    "comparison.json": "128b501253da5aca882f5deb1dd72ed18d22f4051769e2710edf858c8e049926",
+    "explanations.json": "4874882c52935b4e9aff9413936b6b7b42490515e29d4bbfe0250fbb5af14d9c",
+    "forecasts.csv": "e57fde415e6811e27c86f5c2e2ac428b68d33a868cd86ae693d103f153ff745b"
+  },
+  "elapsed_seconds": 25.837674799957313
+}

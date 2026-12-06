@@ -1,0 +1,4268 @@
+{
+  "Last week/2012-12-04": {
+    "total": 3959.0,
+    "usual": 5653.75,
+    "holiday": 0.0,
+    "history": -1694.75,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 527.0,
+        "usual": 668.875,
+        "holiday": 0.0,
+        "history": -141.875,
+        "usual_rank": 1,
+        "source": "Copied 527 rentals at this hour on Nov 27."
+      },
+      {
+        "hour": 8,
+        "forecast": 500.0,
+        "usual": 583.5,
+        "holiday": 0.0,
+        "history": -83.5,
+        "usual_rank": 3,
+        "source": "Copied 500 rentals at this hour on Nov 27."
+      },
+      {
+        "hour": 18,
+        "forecast": 482.0,
+        "usual": 610.5,
+        "holiday": 0.0,
+        "history": -128.5,
+        "usual_rank": 2,
+        "source": "Copied 482 rentals at this hour on Nov 27."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16",
+      "2012-10-09"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3959.0,
+      "after": 5653.75
+    }
+  },
+  "Last week/2012-12-05": {
+    "total": 5260.0,
+    "usual": 6457.375,
+    "holiday": 0.0,
+    "history": -1197.375,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 692.0,
+        "usual": 716.25,
+        "holiday": 0.0,
+        "history": -24.25,
+        "usual_rank": 2,
+        "source": "Copied 692 rentals at this hour on Nov 28."
+      },
+      {
+        "hour": 17,
+        "forecast": 563.0,
+        "usual": 739.125,
+        "holiday": 0.0,
+        "history": -176.125,
+        "usual_rank": 1,
+        "source": "Copied 563 rentals at this hour on Nov 28."
+      },
+      {
+        "hour": 18,
+        "forecast": 542.0,
+        "usual": 665.375,
+        "holiday": 0.0,
+        "history": -123.375,
+        "usual_rank": 3,
+        "source": "Copied 542 rentals at this hour on Nov 28."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17",
+      "2012-10-10"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5260.0,
+      "after": 6457.375
+    }
+  },
+  "Last week/2012-12-06": {
+    "total": 5327.0,
+    "usual": 6214.285714285715,
+    "holiday": 0.0,
+    "history": -887.2857142857142,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 679.0,
+        "usual": 656.2857142857143,
+        "holiday": 0.0,
+        "history": 22.714285714285666,
+        "usual_rank": 2,
+        "source": "Copied 679 rentals at this hour on Nov 29."
+      },
+      {
+        "hour": 17,
+        "forecast": 561.0,
+        "usual": 699.1428571428571,
+        "holiday": 0.0,
+        "history": -138.1428571428571,
+        "usual_rank": 1,
+        "source": "Copied 561 rentals at this hour on Nov 29."
+      },
+      {
+        "hour": 18,
+        "forecast": 537.0,
+        "usual": 633.0,
+        "holiday": 0.0,
+        "history": -96.0,
+        "usual_rank": 3,
+        "source": "Copied 537 rentals at this hour on Nov 29."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18",
+      "2012-10-11"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5327.0,
+      "after": 6214.285714285715
+    }
+  },
+  "Last week/2012-12-07": {
+    "total": 5668.0,
+    "usual": 6219.125,
+    "holiday": 0.0,
+    "history": -551.125,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 729.0,
+        "usual": 614.5,
+        "holiday": 0.0,
+        "history": 114.5,
+        "usual_rank": 2,
+        "source": "Copied 729 rentals at this hour on Nov 30."
+      },
+      {
+        "hour": 17,
+        "forecast": 582.0,
+        "usual": 643.875,
+        "holiday": 0.0,
+        "history": -61.875,
+        "usual_rank": 1,
+        "source": "Copied 582 rentals at this hour on Nov 30."
+      },
+      {
+        "hour": 18,
+        "forecast": 509.0,
+        "usual": 504.0,
+        "holiday": 0.0,
+        "history": 5.0,
+        "usual_rank": 3,
+        "source": "Copied 509 rentals at this hour on Nov 30."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19",
+      "2012-10-12"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5668.0,
+      "after": 6219.125
+    }
+  },
+  "Last week/2012-12-08": {
+    "total": 5191.0,
+    "usual": 6324.5,
+    "holiday": 0.0,
+    "history": -1133.5,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 509.0,
+        "usual": 588.0,
+        "holiday": 0.0,
+        "history": -79.0,
+        "usual_rank": 1,
+        "source": "Copied 509 rentals at this hour on Dec 01."
+      },
+      {
+        "hour": 15,
+        "forecast": 484.0,
+        "usual": 552.375,
+        "holiday": 0.0,
+        "history": -68.375,
+        "usual_rank": 3,
+        "source": "Copied 484 rentals at this hour on Dec 01."
+      },
+      {
+        "hour": 14,
+        "forecast": 479.0,
+        "usual": 559.75,
+        "holiday": 0.0,
+        "history": -80.75,
+        "usual_rank": 2,
+        "source": "Copied 479 rentals at this hour on Dec 01."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20",
+      "2012-10-13"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5191.0,
+      "after": 6324.5
+    }
+  },
+  "Last week/2012-12-09": {
+    "total": 4649.0,
+    "usual": 5060.5,
+    "holiday": 0.0,
+    "history": -411.5,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 520.0,
+        "usual": 481.625,
+        "holiday": 0.0,
+        "history": 38.375,
+        "usual_rank": 1,
+        "source": "Copied 520 rentals at this hour on Dec 02."
+      },
+      {
+        "hour": 14,
+        "forecast": 473.0,
+        "usual": 470.875,
+        "holiday": 0.0,
+        "history": 2.125,
+        "usual_rank": 3,
+        "source": "Copied 473 rentals at this hour on Dec 02."
+      },
+      {
+        "hour": 16,
+        "forecast": 443.0,
+        "usual": 435.75,
+        "holiday": 0.0,
+        "history": 7.25,
+        "usual_rank": 5,
+        "source": "Copied 443 rentals at this hour on Dec 02."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21",
+      "2012-10-14"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4649.0,
+      "after": 5060.5
+    }
+  },
+  "Last week/2012-12-10": {
+    "total": 6234.0,
+    "usual": 5932.0,
+    "holiday": 0.0,
+    "history": 302.0,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 731.0,
+        "usual": 633.0,
+        "holiday": 0.0,
+        "history": 98.0,
+        "usual_rank": 2,
+        "source": "Copied 731 rentals at this hour on Dec 03."
+      },
+      {
+        "hour": 17,
+        "forecast": 708.0,
+        "usual": 674.1428571428571,
+        "holiday": 0.0,
+        "history": 33.85714285714289,
+        "usual_rank": 1,
+        "source": "Copied 708 rentals at this hour on Dec 03."
+      },
+      {
+        "hour": 18,
+        "forecast": 692.0,
+        "usual": 582.5714285714286,
+        "holiday": 0.0,
+        "history": 109.42857142857144,
+        "usual_rank": 3,
+        "source": "Copied 692 rentals at this hour on Dec 03."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22",
+      "2012-10-15"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 6234.0,
+      "after": 5932.0
+    }
+  },
+  "Last week/2012-12-11": {
+    "total": 6606.0,
+    "usual": 5568.75,
+    "holiday": 0.0,
+    "history": 1037.25,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 743.0,
+        "usual": 645.375,
+        "holiday": 0.0,
+        "history": 97.625,
+        "usual_rank": 1,
+        "source": "Copied 743 rentals at this hour on Dec 04."
+      },
+      {
+        "hour": 18,
+        "forecast": 731.0,
+        "usual": 584.875,
+        "holiday": 0.0,
+        "history": 146.125,
+        "usual_rank": 3,
+        "source": "Copied 731 rentals at this hour on Dec 04."
+      },
+      {
+        "hour": 8,
+        "forecast": 721.0,
+        "usual": 629.25,
+        "holiday": 0.0,
+        "history": 91.75,
+        "usual_rank": 2,
+        "source": "Copied 721 rentals at this hour on Dec 04."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 6606.0,
+      "after": 5568.75
+    }
+  },
+  "Last week/2012-12-12": {
+    "total": 5729.0,
+    "usual": 6168.375,
+    "holiday": 0.0,
+    "history": -439.375,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 759.0,
+        "usual": 701.625,
+        "holiday": 0.0,
+        "history": 57.375,
+        "usual_rank": 1,
+        "source": "Copied 759 rentals at this hour on Dec 05."
+      },
+      {
+        "hour": 18,
+        "forecast": 609.0,
+        "usual": 631.875,
+        "holiday": 0.0,
+        "history": -22.875,
+        "usual_rank": 3,
+        "source": "Copied 609 rentals at this hour on Dec 05."
+      },
+      {
+        "hour": 17,
+        "forecast": 605.0,
+        "usual": 694.875,
+        "holiday": 0.0,
+        "history": -89.875,
+        "usual_rank": 2,
+        "source": "Copied 605 rentals at this hour on Dec 05."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5729.0,
+      "after": 6168.375
+    }
+  },
+  "Last week/2012-12-13": {
+    "total": 5375.0,
+    "usual": 5928.428571428572,
+    "holiday": 0.0,
+    "history": -553.4285714285714,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 659.0,
+        "usual": 647.8571428571429,
+        "holiday": 0.0,
+        "history": 11.14285714285711,
+        "usual_rank": 2,
+        "source": "Copied 659 rentals at this hour on Dec 06."
+      },
+      {
+        "hour": 17,
+        "forecast": 617.0,
+        "usual": 650.5714285714286,
+        "holiday": 0.0,
+        "history": -33.571428571428555,
+        "usual_rank": 1,
+        "source": "Copied 617 rentals at this hour on Dec 06."
+      },
+      {
+        "hour": 18,
+        "forecast": 565.0,
+        "usual": 583.0,
+        "holiday": 0.0,
+        "history": -18.0,
+        "usual_rank": 3,
+        "source": "Copied 565 rentals at this hour on Dec 06."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5375.0,
+      "after": 5928.428571428572
+    }
+  },
+  "Last week/2012-12-14": {
+    "total": 5008.0,
+    "usual": 5908.125,
+    "holiday": 0.0,
+    "history": -900.125,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 568.0,
+        "usual": 604.125,
+        "holiday": 0.0,
+        "history": -36.125,
+        "usual_rank": 2,
+        "source": "Copied 568 rentals at this hour on Dec 07."
+      },
+      {
+        "hour": 18,
+        "forecast": 498.0,
+        "usual": 472.5,
+        "holiday": 0.0,
+        "history": 25.5,
+        "usual_rank": 3,
+        "source": "Copied 498 rentals at this hour on Dec 07."
+      },
+      {
+        "hour": 8,
+        "forecast": 441.0,
+        "usual": 607.5,
+        "holiday": 0.0,
+        "history": -166.5,
+        "usual_rank": 1,
+        "source": "Copied 441 rentals at this hour on Dec 07."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5008.0,
+      "after": 5908.125
+    }
+  },
+  "Last week/2012-12-15": {
+    "total": 5582.0,
+    "usual": 5977.75,
+    "holiday": 0.0,
+    "history": -395.75,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 547.0,
+        "usual": 562.875,
+        "holiday": 0.0,
+        "history": -15.875,
+        "usual_rank": 1,
+        "source": "Copied 547 rentals at this hour on Dec 08."
+      },
+      {
+        "hour": 14,
+        "forecast": 542.0,
+        "usual": 547.625,
+        "holiday": 0.0,
+        "history": -5.625,
+        "usual_rank": 2,
+        "source": "Copied 542 rentals at this hour on Dec 08."
+      },
+      {
+        "hour": 15,
+        "forecast": 541.0,
+        "usual": 535.375,
+        "holiday": 0.0,
+        "history": 5.625,
+        "usual_rank": 3,
+        "source": "Copied 541 rentals at this hour on Dec 08."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5582.0,
+      "after": 5977.75
+    }
+  },
+  "Last week/2012-12-16": {
+    "total": 3228.0,
+    "usual": 5202.875,
+    "holiday": 0.0,
+    "history": -1974.875,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 315.0,
+        "usual": 497.625,
+        "holiday": 0.0,
+        "history": -182.625,
+        "usual_rank": 1,
+        "source": "Copied 315 rentals at this hour on Dec 09."
+      },
+      {
+        "hour": 13,
+        "forecast": 285.0,
+        "usual": 486.0,
+        "holiday": 0.0,
+        "history": -201.0,
+        "usual_rank": 3,
+        "source": "Copied 285 rentals at this hour on Dec 09."
+      },
+      {
+        "hour": 16,
+        "forecast": 253.0,
+        "usual": 449.5,
+        "holiday": 0.0,
+        "history": -196.5,
+        "usual_rank": 5,
+        "source": "Copied 253 rentals at this hour on Dec 09."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3228.0,
+      "after": 5202.875
+    }
+  },
+  "Last week/2012-12-17": {
+    "total": 5170.0,
+    "usual": 6040.0,
+    "holiday": 0.0,
+    "history": -870.0000000000001,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 616.0,
+        "usual": 704.2857142857143,
+        "holiday": 0.0,
+        "history": -88.28571428571433,
+        "usual_rank": 1,
+        "source": "Copied 616 rentals at this hour on Dec 10."
+      },
+      {
+        "hour": 8,
+        "forecast": 584.0,
+        "usual": 680.7142857142857,
+        "holiday": 0.0,
+        "history": -96.71428571428567,
+        "usual_rank": 2,
+        "source": "Copied 584 rentals at this hour on Dec 10."
+      },
+      {
+        "hour": 18,
+        "forecast": 564.0,
+        "usual": 616.2857142857143,
+        "holiday": 0.0,
+        "history": -52.285714285714334,
+        "usual_rank": 3,
+        "source": "Copied 564 rentals at this hour on Dec 10."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5170.0,
+      "after": 6040.0
+    }
+  },
+  "Last week/2012-12-18": {
+    "total": 5501.0,
+    "usual": 5595.5,
+    "holiday": 0.0,
+    "history": -94.5,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 724.0,
+        "usual": 630.25,
+        "holiday": 0.0,
+        "history": 93.75,
+        "usual_rank": 2,
+        "source": "Copied 724 rentals at this hour on Dec 11."
+      },
+      {
+        "hour": 17,
+        "forecast": 601.0,
+        "usual": 637.5,
+        "holiday": 0.0,
+        "history": -36.5,
+        "usual_rank": 1,
+        "source": "Copied 601 rentals at this hour on Dec 11."
+      },
+      {
+        "hour": 18,
+        "forecast": 546.0,
+        "usual": 578.25,
+        "holiday": 0.0,
+        "history": -32.25,
+        "usual_rank": 3,
+        "source": "Copied 546 rentals at this hour on Dec 11."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5501.0,
+      "after": 5595.5
+    }
+  },
+  "Last week/2012-12-19": {
+    "total": 5319.0,
+    "usual": 5923.125,
+    "holiday": 0.0,
+    "history": -604.125,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 688.0,
+        "usual": 691.625,
+        "holiday": 0.0,
+        "history": -3.625,
+        "usual_rank": 1,
+        "source": "Copied 688 rentals at this hour on Dec 12."
+      },
+      {
+        "hour": 17,
+        "forecast": 561.0,
+        "usual": 652.0,
+        "holiday": 0.0,
+        "history": -91.0,
+        "usual_rank": 2,
+        "source": "Copied 561 rentals at this hour on Dec 12."
+      },
+      {
+        "hour": 18,
+        "forecast": 540.0,
+        "usual": 602.5,
+        "holiday": 0.0,
+        "history": -62.5,
+        "usual_rank": 3,
+        "source": "Copied 540 rentals at this hour on Dec 12."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5319.0,
+      "after": 5923.125
+    }
+  },
+  "Last week/2012-12-20": {
+    "total": 5532.0,
+    "usual": 5614.857142857143,
+    "holiday": 0.0,
+    "history": -82.85714285714286,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 679.0,
+        "usual": 628.0,
+        "holiday": 0.0,
+        "history": 51.0,
+        "usual_rank": 1,
+        "source": "Copied 679 rentals at this hour on Dec 13."
+      },
+      {
+        "hour": 17,
+        "forecast": 550.0,
+        "usual": 620.5714285714286,
+        "holiday": 0.0,
+        "history": -70.57142857142856,
+        "usual_rank": 2,
+        "source": "Copied 550 rentals at this hour on Dec 13."
+      },
+      {
+        "hour": 18,
+        "forecast": 466.0,
+        "usual": 564.8571428571429,
+        "holiday": 0.0,
+        "history": -98.85714285714289,
+        "usual_rank": 3,
+        "source": "Copied 466 rentals at this hour on Dec 13."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5532.0,
+      "after": 5614.857142857143
+    }
+  },
+  "Last week/2012-12-21": {
+    "total": 5611.0,
+    "usual": 5623.875,
+    "holiday": 0.0,
+    "history": -12.875,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 636.0,
+        "usual": 569.5,
+        "holiday": 0.0,
+        "history": 66.5,
+        "usual_rank": 2,
+        "source": "Copied 636 rentals at this hour on Dec 14."
+      },
+      {
+        "hour": 17,
+        "forecast": 622.0,
+        "usual": 570.5,
+        "holiday": 0.0,
+        "history": 51.5,
+        "usual_rank": 1,
+        "source": "Copied 622 rentals at this hour on Dec 14."
+      },
+      {
+        "hour": 18,
+        "forecast": 455.0,
+        "usual": 454.5,
+        "holiday": 0.0,
+        "history": 0.5,
+        "usual_rank": 3,
+        "source": "Copied 455 rentals at this hour on Dec 14."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5611.0,
+      "after": 5623.875
+    }
+  },
+  "Last week/2012-12-22": {
+    "total": 5047.0,
+    "usual": 5786.875,
+    "holiday": 0.0,
+    "history": -739.875,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 456.0,
+        "usual": 547.5,
+        "holiday": 0.0,
+        "history": -91.5,
+        "usual_rank": 1,
+        "source": "Copied 456 rentals at this hour on Dec 15."
+      },
+      {
+        "hour": 12,
+        "forecast": 453.0,
+        "usual": 497.25,
+        "holiday": 0.0,
+        "history": -44.25,
+        "usual_rank": 4,
+        "source": "Copied 453 rentals at this hour on Dec 15."
+      },
+      {
+        "hour": 15,
+        "forecast": 447.0,
+        "usual": 526.125,
+        "holiday": 0.0,
+        "history": -79.125,
+        "usual_rank": 3,
+        "source": "Copied 447 rentals at this hour on Dec 15."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5047.0,
+      "after": 5786.875
+    }
+  },
+  "Last week/2012-12-23": {
+    "total": 3786.0,
+    "usual": 4776.5,
+    "holiday": 0.0,
+    "history": -990.5,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 417.0,
+        "usual": 466.75,
+        "holiday": 0.0,
+        "history": -49.75,
+        "usual_rank": 1,
+        "source": "Copied 417 rentals at this hour on Dec 16."
+      },
+      {
+        "hour": 16,
+        "forecast": 400.0,
+        "usual": 408.5,
+        "holiday": 0.0,
+        "history": -8.5,
+        "usual_rank": 5,
+        "source": "Copied 400 rentals at this hour on Dec 16."
+      },
+      {
+        "hour": 13,
+        "forecast": 356.0,
+        "usual": 444.25,
+        "holiday": 0.0,
+        "history": -88.25,
+        "usual_rank": 2,
+        "source": "Copied 356 rentals at this hour on Dec 16."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3786.0,
+      "after": 4776.5
+    }
+  },
+  "Last week/2012-12-24": {
+    "total": 4585.0,
+    "usual": 5939.285714285715,
+    "holiday": 0.0,
+    "history": -1354.2857142857144,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 592.0,
+        "usual": 658.8571428571429,
+        "holiday": 0.0,
+        "history": -66.85714285714289,
+        "usual_rank": 2,
+        "source": "Copied 592 rentals at this hour on Dec 17."
+      },
+      {
+        "hour": 18,
+        "forecast": 507.0,
+        "usual": 612.2857142857143,
+        "holiday": 0.0,
+        "history": -105.28571428571433,
+        "usual_rank": 3,
+        "source": "Copied 507 rentals at this hour on Dec 17."
+      },
+      {
+        "hour": 17,
+        "forecast": 495.0,
+        "usual": 682.8571428571429,
+        "holiday": 0.0,
+        "history": -187.8571428571429,
+        "usual_rank": 1,
+        "source": "Copied 495 rentals at this hour on Dec 17."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4585.0,
+      "after": 5939.285714285715
+    }
+  },
+  "Last week/2012-12-25": {
+    "total": 5557.0,
+    "usual": 5341.375,
+    "holiday": 0.0,
+    "history": 215.625,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 662.0,
+        "usual": 616.375,
+        "holiday": 0.0,
+        "history": 45.625,
+        "usual_rank": 1,
+        "source": "Copied 662 rentals at this hour on Dec 18."
+      },
+      {
+        "hour": 17,
+        "forecast": 572.0,
+        "usual": 594.75,
+        "holiday": 0.0,
+        "history": -22.75,
+        "usual_rank": 2,
+        "source": "Copied 572 rentals at this hour on Dec 18."
+      },
+      {
+        "hour": 18,
+        "forecast": 525.0,
+        "usual": 541.75,
+        "holiday": 0.0,
+        "history": -16.75,
+        "usual_rank": 3,
+        "source": "Copied 525 rentals at this hour on Dec 18."
+      }
+    ],
+    "warnings": [
+      "Holiday timing is less reliable. The fitting period contained 20 holiday dates."
+    ],
+    "donors": [
+      "2012-12-18",
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5557.0,
+      "after": 5341.375
+    }
+  },
+  "Last week/2012-12-26": {
+    "total": 5267.0,
+    "usual": 5655.375,
+    "holiday": 0.0,
+    "history": -388.375,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 678.0,
+        "usual": 675.5,
+        "holiday": 0.0,
+        "history": 2.5,
+        "usual_rank": 1,
+        "source": "Copied 678 rentals at this hour on Dec 19."
+      },
+      {
+        "hour": 18,
+        "forecast": 569.0,
+        "usual": 559.5,
+        "holiday": 0.0,
+        "history": 9.5,
+        "usual_rank": 3,
+        "source": "Copied 569 rentals at this hour on Dec 19."
+      },
+      {
+        "hour": 17,
+        "forecast": 562.0,
+        "usual": 611.125,
+        "holiday": 0.0,
+        "history": -49.125,
+        "usual_rank": 2,
+        "source": "Copied 562 rentals at this hour on Dec 19."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-19",
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5267.0,
+      "after": 5655.375
+    }
+  },
+  "Last week/2012-12-27": {
+    "total": 4128.0,
+    "usual": 5332.428571428572,
+    "holiday": 0.0,
+    "history": -1204.4285714285716,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 599.0,
+        "usual": 605.8571428571429,
+        "holiday": 0.0,
+        "history": -6.85714285714289,
+        "usual_rank": 1,
+        "source": "Copied 599 rentals at this hour on Dec 20."
+      },
+      {
+        "hour": 17,
+        "forecast": 475.0,
+        "usual": 572.0,
+        "holiday": 0.0,
+        "history": -97.0,
+        "usual_rank": 2,
+        "source": "Copied 475 rentals at this hour on Dec 20."
+      },
+      {
+        "hour": 18,
+        "forecast": 381.0,
+        "usual": 518.8571428571429,
+        "holiday": 0.0,
+        "history": -137.8571428571429,
+        "usual_rank": 3,
+        "source": "Copied 381 rentals at this hour on Dec 20."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-20",
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4128.0,
+      "after": 5332.428571428572
+    }
+  },
+  "Last week/2012-12-28": {
+    "total": 3623.0,
+    "usual": 5647.25,
+    "holiday": 0.0,
+    "history": -2024.25,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 472.0,
+        "usual": 590.625,
+        "holiday": 0.0,
+        "history": -118.625,
+        "usual_rank": 2,
+        "source": "Copied 472 rentals at this hour on Dec 21."
+      },
+      {
+        "hour": 17,
+        "forecast": 321.0,
+        "usual": 595.125,
+        "holiday": 0.0,
+        "history": -274.125,
+        "usual_rank": 1,
+        "source": "Copied 321 rentals at this hour on Dec 21."
+      },
+      {
+        "hour": 16,
+        "forecast": 281.0,
+        "usual": 421.75,
+        "holiday": 0.0,
+        "history": -140.75,
+        "usual_rank": 4,
+        "source": "Copied 281 rentals at this hour on Dec 21."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-21",
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3623.0,
+      "after": 5647.25
+    }
+  },
+  "Last week/2012-12-29": {
+    "total": 1749.0,
+    "usual": 5406.5,
+    "holiday": 0.0,
+    "history": -3657.5,
+    "peaks": [
+      {
+        "hour": 14,
+        "forecast": 161.0,
+        "usual": 505.125,
+        "holiday": 0.0,
+        "history": -344.125,
+        "usual_rank": 2,
+        "source": "Copied 161 rentals at this hour on Dec 22."
+      },
+      {
+        "hour": 11,
+        "forecast": 159.0,
+        "usual": 398.625,
+        "holiday": 0.0,
+        "history": -239.625,
+        "usual_rank": 6,
+        "source": "Copied 159 rentals at this hour on Dec 22."
+      },
+      {
+        "hour": 13,
+        "forecast": 158.0,
+        "usual": 515.25,
+        "holiday": 0.0,
+        "history": -357.25,
+        "usual_rank": 1,
+        "source": "Copied 158 rentals at this hour on Dec 22."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-22",
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 1749.0,
+      "after": 5406.5
+    }
+  },
+  "Last week/2012-12-30": {
+    "total": 1787.0,
+    "usual": 4396.75,
+    "holiday": 0.0,
+    "history": -2609.75,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 196.0,
+        "usual": 434.5,
+        "holiday": 0.0,
+        "history": -238.5,
+        "usual_rank": 1,
+        "source": "Copied 196 rentals at this hour on Dec 23."
+      },
+      {
+        "hour": 16,
+        "forecast": 190.0,
+        "usual": 384.625,
+        "holiday": 0.0,
+        "history": -194.625,
+        "usual_rank": 5,
+        "source": "Copied 190 rentals at this hour on Dec 23."
+      },
+      {
+        "hour": 13,
+        "forecast": 186.0,
+        "usual": 410.5,
+        "holiday": 0.0,
+        "history": -224.5,
+        "usual_rank": 2,
+        "source": "Copied 186 rentals at this hour on Dec 23."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-23",
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 1787.0,
+      "after": 4396.75
+    }
+  },
+  "Last week/2012-12-31": {
+    "total": 925.0,
+    "usual": 5586.0,
+    "holiday": 0.0,
+    "history": -4661.0,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 135.0,
+        "usual": 261.14285714285717,
+        "holiday": 0.0,
+        "history": -126.14285714285717,
+        "usual_rank": 11,
+        "source": "Copied 135 rentals at this hour on Dec 24."
+      },
+      {
+        "hour": 11,
+        "forecast": 124.0,
+        "usual": 213.42857142857142,
+        "holiday": 0.0,
+        "history": -89.42857142857142,
+        "usual_rank": 13,
+        "source": "Copied 124 rentals at this hour on Dec 24."
+      },
+      {
+        "hour": 10,
+        "forecast": 103.0,
+        "usual": 166.85714285714286,
+        "holiday": 0.0,
+        "history": -63.85714285714286,
+        "usual_rank": 15,
+        "source": "Copied 103 rentals at this hour on Dec 24."
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-24",
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 925.0,
+      "after": 5586.0
+    }
+  },
+  "Seasonal autoregression/2012-12-04": {
+    "total": 5191.597289350253,
+    "usual": 5832.1234347661575,
+    "holiday": 0.0,
+    "history": -640.5261454159042,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 614.663163442024,
+        "usual": 594.2212106771731,
+        "holiday": 0.0,
+        "history": 20.441952764850953,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 587.6498990805668,
+        "usual": 685.8045882725598,
+        "holiday": 0.0,
+        "history": -98.15468919199304,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 553.1546495086636,
+        "usual": 617.5633030763942,
+        "holiday": 0.0,
+        "history": -64.40865356773054,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16",
+      "2012-10-09"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5191.597289350253,
+      "after": 5832.1234347661575
+    }
+  },
+  "Seasonal autoregression/2012-12-05": {
+    "total": 5545.832442255353,
+    "usual": 6516.975151401644,
+    "holiday": 0.0,
+    "history": -971.142709146291,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 630.9094719813326,
+        "usual": 700.7051661442445,
+        "holiday": 0.0,
+        "history": -69.7956941629119,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 519.7964926369209,
+        "usual": 762.7701631357319,
+        "holiday": 0.0,
+        "history": -242.97367049881098,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 485.0626283866583,
+        "usual": 685.2278469853138,
+        "holiday": 0.0,
+        "history": -200.16521859865554,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17",
+      "2012-10-10"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5545.832442255353,
+      "after": 6516.975151401644
+    }
+  },
+  "Seasonal autoregression/2012-12-06": {
+    "total": 4301.222883532648,
+    "usual": 6550.003249512814,
+    "holiday": 0.0,
+    "history": -2248.780365980167,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 458.38546874355774,
+        "usual": 702.0865663379294,
+        "holiday": 0.0,
+        "history": -243.70109759437167,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 384.5089030007281,
+        "usual": 739.1166899688968,
+        "holiday": 0.0,
+        "history": -354.60778696816874,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 361.5540053495895,
+        "usual": 682.7078773200421,
+        "holiday": 0.0,
+        "history": -321.15387197045266,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18",
+      "2012-10-11"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4301.222883532648,
+      "after": 6550.003249512814
+    }
+  },
+  "Seasonal autoregression/2012-12-07": {
+    "total": 4944.665382011028,
+    "usual": 6318.286783963853,
+    "holiday": 0.0,
+    "history": -1373.6214019528252,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 470.91911463914664,
+        "usual": 656.0240764444745,
+        "holiday": 0.0,
+        "history": -185.1049618053279,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 452.6268336558514,
+        "usual": 640.4969495078094,
+        "holiday": 0.0,
+        "history": -187.87011585195802,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 396.46107846923496,
+        "usual": 535.431087203792,
+        "holiday": 0.0,
+        "history": -138.97000873455704,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19",
+      "2012-10-12"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4944.665382011028,
+      "after": 6318.286783963853
+    }
+  },
+  "Seasonal autoregression/2012-12-08": {
+    "total": 4055.792755750804,
+    "usual": 6546.998949933402,
+    "holiday": 0.0,
+    "history": -2491.2061941825987,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 329.8161934016463,
+        "usual": 547.2534351846887,
+        "holiday": 0.0,
+        "history": -217.4372417830424,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 15,
+        "forecast": 328.5115322069396,
+        "usual": 532.4257769946663,
+        "holiday": 0.0,
+        "history": -203.91424478772672,
+        "usual_rank": 4,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 317.98298074768496,
+        "usual": 535.3122271549844,
+        "holiday": 0.0,
+        "history": -217.32924640729942,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20",
+      "2012-10-13"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4055.792755750804,
+      "after": 6546.998949933402
+    }
+  },
+  "Seasonal autoregression/2012-12-09": {
+    "total": 4047.0943249158095,
+    "usual": 5518.285891560807,
+    "holiday": 0.0,
+    "history": -1471.1915666449975,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 385.00237859342315,
+        "usual": 506.6503293812077,
+        "holiday": 0.0,
+        "history": -121.64795078778457,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 381.00155432896105,
+        "usual": 504.1322950800171,
+        "holiday": 0.0,
+        "history": -123.13074075105607,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 15,
+        "forecast": 375.3361079611851,
+        "usual": 486.847963319469,
+        "holiday": 0.0,
+        "history": -111.51185535828387,
+        "usual_rank": 4,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21",
+      "2012-10-14"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4047.0943249158095,
+      "after": 5518.285891560807
+    }
+  },
+  "Seasonal autoregression/2012-12-10": {
+    "total": 5128.351899385226,
+    "usual": 5765.45269424402,
+    "holiday": 0.0,
+    "history": -637.1007948587936,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 539.8159292794442,
+        "usual": 535.9409784757949,
+        "holiday": 0.0,
+        "history": 3.8749508036493125,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 531.4534684552985,
+        "usual": 605.330510438928,
+        "holiday": 0.0,
+        "history": -73.8770419836294,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 506.6387207099362,
+        "usual": 509.24432500224657,
+        "holiday": 0.0,
+        "history": -2.6056042923103746,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22",
+      "2012-10-15"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5128.351899385226,
+      "after": 5765.45269424402
+    }
+  },
+  "Seasonal autoregression/2012-12-11": {
+    "total": 5294.868391429189,
+    "usual": 5727.8115596430125,
+    "holiday": 0.0,
+    "history": -432.9431682138243,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 623.0159132376846,
+        "usual": 664.5439483971076,
+        "holiday": 0.0,
+        "history": -41.528035159422984,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 599.2006849064443,
+        "usual": 613.6647320768835,
+        "holiday": 0.0,
+        "history": -14.464047170439244,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 589.7619057522182,
+        "usual": 601.4011861637699,
+        "holiday": 0.0,
+        "history": -11.639280411551681,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5294.868391429189,
+      "after": 5727.8115596430125
+    }
+  },
+  "Seasonal autoregression/2012-12-12": {
+    "total": 5527.228192048908,
+    "usual": 6289.559325907884,
+    "holiday": 0.0,
+    "history": -762.3311338589756,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 712.9394113965913,
+        "usual": 681.0705496065273,
+        "holiday": 0.0,
+        "history": 31.86886179006399,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 577.8582625799638,
+        "usual": 716.2154600251731,
+        "holiday": 0.0,
+        "history": -138.3571974452093,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 559.4194876818881,
+        "usual": 643.1724434680569,
+        "holiday": 0.0,
+        "history": -83.75295578616885,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5527.228192048908,
+      "after": 6289.559325907884
+    }
+  },
+  "Seasonal autoregression/2012-12-13": {
+    "total": 5366.880978522044,
+    "usual": 6103.809836775668,
+    "holiday": 0.0,
+    "history": -736.9288582536233,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 661.1226970153966,
+        "usual": 657.6913500657812,
+        "holiday": 0.0,
+        "history": 3.431346949615431,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 572.6725727091433,
+        "usual": 666.0709286399431,
+        "holiday": 0.0,
+        "history": -93.39835593079977,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 540.1197557412266,
+        "usual": 610.7656006408859,
+        "holiday": 0.0,
+        "history": -70.64584489965921,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5366.880978522044,
+      "after": 6103.809836775668
+    }
+  },
+  "Seasonal autoregression/2012-12-14": {
+    "total": 5424.958995593368,
+    "usual": 5974.50526522534,
+    "holiday": 0.0,
+    "history": -549.5462696319707,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 598.5657684970274,
+        "usual": 604.441522478236,
+        "holiday": 0.0,
+        "history": -5.875753981208618,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 560.7808417949601,
+        "usual": 611.3031482833925,
+        "holiday": 0.0,
+        "history": -50.52230648843238,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 487.9084418200475,
+        "usual": 498.30413353014524,
+        "holiday": 0.0,
+        "history": -10.395691710097708,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5424.958995593368,
+      "after": 5974.50526522534
+    }
+  },
+  "Seasonal autoregression/2012-12-15": {
+    "total": 5466.458831012196,
+    "usual": 6053.46925201552,
+    "holiday": 0.0,
+    "history": -587.010421003324,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 474.8483984650967,
+        "usual": 511.12520332031943,
+        "holiday": 0.0,
+        "history": -36.276804855222736,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 15,
+        "forecast": 461.90478342985534,
+        "usual": 496.4712464694601,
+        "holiday": 0.0,
+        "history": -34.56646303960474,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 458.5522729800806,
+        "usual": 492.6263913170689,
+        "holiday": 0.0,
+        "history": -34.074118336988306,
+        "usual_rank": 4,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5466.458831012196,
+      "after": 6053.46925201552
+    }
+  },
+  "Seasonal autoregression/2012-12-16": {
+    "total": 4259.343342290116,
+    "usual": 5314.424960951592,
+    "holiday": 0.0,
+    "history": -1055.0816186614759,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 425.10575356106665,
+        "usual": 487.1104945458849,
+        "holiday": 0.0,
+        "history": -62.00474098481823,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 379.62858358386893,
+        "usual": 490.41279720299565,
+        "holiday": 0.0,
+        "history": -110.78421361912672,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 369.80948303186153,
+        "usual": 490.2899199622248,
+        "holiday": 0.0,
+        "history": -120.48043693036328,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4259.343342290116,
+      "after": 5314.424960951592
+    }
+  },
+  "Seasonal autoregression/2012-12-17": {
+    "total": 5314.220204003193,
+    "usual": 5604.232256361774,
+    "holiday": 0.0,
+    "history": -290.0120523585808,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 561.3634454461845,
+        "usual": 589.9662229767171,
+        "holiday": 0.0,
+        "history": -28.602777530532535,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 525.9207177840846,
+        "usual": 543.5180751598919,
+        "holiday": 0.0,
+        "history": -17.59735737580729,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 505.75176003483,
+        "usual": 508.6582930832165,
+        "holiday": 0.0,
+        "history": -2.906533048386507,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5314.220204003193,
+      "after": 5604.232256361774
+    }
+  },
+  "Seasonal autoregression/2012-12-18": {
+    "total": 5776.951686713901,
+    "usual": 5690.124947173876,
+    "holiday": 0.0,
+    "history": 86.82673954002608,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 687.7548040283096,
+        "usual": 627.5970058816,
+        "holiday": 0.0,
+        "history": 60.15779814670964,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 627.1069444241829,
+        "usual": 648.7643157773598,
+        "holiday": 0.0,
+        "history": -21.657371353176927,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 606.5726545718921,
+        "usual": 588.6105244999418,
+        "holiday": 0.0,
+        "history": 17.962130071950355,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5776.951686713901,
+      "after": 5690.124947173876
+    }
+  },
+  "Seasonal autoregression/2012-12-19": {
+    "total": 5578.238012589009,
+    "usual": 6030.5741568193425,
+    "holiday": 0.0,
+    "history": -452.3361442303336,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 698.7011968893803,
+        "usual": 668.8090966816061,
+        "holiday": 0.0,
+        "history": 29.892100207774206,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 572.9287896963464,
+        "usual": 673.7973525376573,
+        "holiday": 0.0,
+        "history": -100.8685628413109,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 555.9843896346123,
+        "usual": 611.1295700172598,
+        "holiday": 0.0,
+        "history": -55.14518038264748,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5578.238012589009,
+      "after": 6030.5741568193425
+    }
+  },
+  "Seasonal autoregression/2012-12-20": {
+    "total": 5441.6064494788225,
+    "usual": 5810.171775426759,
+    "holiday": 0.0,
+    "history": -368.56532594793754,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 659.250810376859,
+        "usual": 643.1338052855526,
+        "holiday": 0.0,
+        "history": 16.117005091306396,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 570.311446551094,
+        "usual": 626.2064583421135,
+        "holiday": 0.0,
+        "history": -55.89501179101944,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 521.2901838377012,
+        "usual": 574.0819066093012,
+        "holiday": 0.0,
+        "history": -52.79172277160001,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5441.6064494788225,
+      "after": 5810.171775426759
+    }
+  },
+  "Seasonal autoregression/2012-12-21": {
+    "total": 5074.837226734956,
+    "usual": 5696.421589097042,
+    "holiday": 0.0,
+    "history": -621.5843623620856,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 558.3273058425513,
+        "usual": 574.3800081205097,
+        "holiday": 0.0,
+        "history": -16.052702277958474,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 540.6526668199903,
+        "usual": 583.537007397385,
+        "holiday": 0.0,
+        "history": -42.88434057739471,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 448.23468574931974,
+        "usual": 470.88451468019775,
+        "holiday": 0.0,
+        "history": -22.649828930878016,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5074.837226734956,
+      "after": 5696.421589097042
+    }
+  },
+  "Seasonal autoregression/2012-12-22": {
+    "total": 4990.258758917278,
+    "usual": 5856.6942010317,
+    "holiday": 0.0,
+    "history": -866.435442114422,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 440.2612784045073,
+        "usual": 494.0380092119575,
+        "holiday": 0.0,
+        "history": -53.77673080745018,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 15,
+        "forecast": 439.39624598494976,
+        "usual": 484.14278302915704,
+        "holiday": 0.0,
+        "history": -44.74653704420729,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 422.5532981669056,
+        "usual": 483.58522478528164,
+        "holiday": 0.0,
+        "history": -61.03192661837602,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4990.258758917278,
+      "after": 5856.6942010317
+    }
+  },
+  "Seasonal autoregression/2012-12-23": {
+    "total": 3193.9739097774027,
+    "usual": 5126.386007876332,
+    "holiday": 0.0,
+    "history": -1932.4120980989283,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 314.4274674505813,
+        "usual": 474.98326016087145,
+        "holiday": 0.0,
+        "history": -160.55579271029018,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 283.5729230552058,
+        "usual": 430.1866278837377,
+        "holiday": 0.0,
+        "history": -146.61370482853187,
+        "usual_rank": 5,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 282.77538985115984,
+        "usual": 473.22766769380775,
+        "holiday": 0.0,
+        "history": -190.4522778426479,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3193.9739097774027,
+      "after": 5126.386007876332
+    }
+  },
+  "Seasonal autoregression/2012-12-24": {
+    "total": 4275.473388649066,
+    "usual": 5516.613940916994,
+    "holiday": 0.0,
+    "history": -1241.1405522679274,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 463.85426556396794,
+        "usual": 552.3584918930309,
+        "holiday": 0.0,
+        "history": -88.50422632906293,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 454.33138810886146,
+        "usual": 586.5414847119235,
+        "holiday": 0.0,
+        "history": -132.21009660306208,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 434.2150480580726,
+        "usual": 510.8703537997018,
+        "holiday": 0.0,
+        "history": -76.65530574162915,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4275.473388649066,
+      "after": 5516.613940916994
+    }
+  },
+  "Seasonal autoregression/2012-12-25": {
+    "total": 4560.473685274817,
+    "usual": 5541.825497896558,
+    "holiday": 0.0,
+    "history": -981.3518126217405,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 547.9001256560306,
+        "usual": 619.119361579586,
+        "holiday": 0.0,
+        "history": -71.2192359235554,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 457.0528373946372,
+        "usual": 618.2849564792813,
+        "holiday": 0.0,
+        "history": -161.23211908464407,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 418.6074801172422,
+        "usual": 565.1865310168116,
+        "holiday": 0.0,
+        "history": -146.57905089956944,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [
+      "Holiday timing is less reliable. The fitting period contained 20 holiday dates."
+    ],
+    "donors": [
+      "2012-12-18",
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4560.473685274817,
+      "after": 5541.825497896558
+    }
+  },
+  "Seasonal autoregression/2012-12-26": {
+    "total": 4406.521690520083,
+    "usual": 5786.564545453224,
+    "holiday": 0.0,
+    "history": -1380.0428549331405,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 527.1789636902612,
+        "usual": 656.3974037468996,
+        "holiday": 0.0,
+        "history": -129.21844005663843,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 444.3397078265486,
+        "usual": 632.4095857635905,
+        "holiday": 0.0,
+        "history": -188.0698779370419,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 437.1819054133156,
+        "usual": 575.804545930853,
+        "holiday": 0.0,
+        "history": -138.62264051753743,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-19",
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4406.521690520083,
+      "after": 5786.564545453224
+    }
+  },
+  "Seasonal autoregression/2012-12-27": {
+    "total": 3946.4122400472634,
+    "usual": 5509.390044782791,
+    "holiday": 0.0,
+    "history": -1562.977804735528,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 499.7449963396218,
+        "usual": 623.4637910524541,
+        "holiday": 0.0,
+        "history": -123.71879471283228,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 408.3503000041393,
+        "usual": 584.3672542261745,
+        "holiday": 0.0,
+        "history": -176.01695422203522,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 338.8677672212051,
+        "usual": 541.2915050017007,
+        "holiday": 0.0,
+        "history": -202.42373778049557,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-20",
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3946.4122400472634,
+      "after": 5509.390044782791
+    }
+  },
+  "Seasonal autoregression/2012-12-28": {
+    "total": 4182.213056621758,
+    "usual": 5507.287132738811,
+    "holiday": 0.0,
+    "history": -1325.0740761170532,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 475.8671827908213,
+        "usual": 571.6796378339272,
+        "holiday": 0.0,
+        "history": -95.81245504310596,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 425.5073130034037,
+        "usual": 559.4367912550566,
+        "holiday": 0.0,
+        "history": -133.92947825165294,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 318.430939178597,
+        "usual": 462.51064670787497,
+        "holiday": 0.0,
+        "history": -144.07970752927798,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-21",
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4182.213056621758,
+      "after": 5507.287132738811
+    }
+  },
+  "Seasonal autoregression/2012-12-29": {
+    "total": 3472.087473134203,
+    "usual": 5539.550438523034,
+    "holiday": 0.0,
+    "history": -2067.4629653888305,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 292.1644309914882,
+        "usual": 473.58343263049557,
+        "holiday": 0.0,
+        "history": -181.41900163900738,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 290.3978395495303,
+        "usual": 464.1627500251325,
+        "holiday": 0.0,
+        "history": -173.76491047560216,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 15,
+        "forecast": 287.474345026252,
+        "usual": 463.24758581409725,
+        "holiday": 0.0,
+        "history": -175.77324078784522,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-22",
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3472.087473134203,
+      "after": 5539.550438523034
+    }
+  },
+  "Seasonal autoregression/2012-12-30": {
+    "total": 2588.0823581848285,
+    "usual": 4654.5366583184,
+    "holiday": 0.0,
+    "history": -2066.4543001335715,
+    "peaks": [
+      {
+        "hour": 16,
+        "forecast": 263.6288470109472,
+        "usual": 392.8085172449371,
+        "holiday": 0.0,
+        "history": -129.1796702339899,
+        "usual_rank": 5,
+        "source": ""
+      },
+      {
+        "hour": 12,
+        "forecast": 250.46774632492924,
+        "usual": 436.63452271838776,
+        "holiday": 0.0,
+        "history": -186.16677639345852,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 231.19518497117429,
+        "usual": 427.7322815264896,
+        "holiday": 0.0,
+        "history": -196.53709655531532,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-23",
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 2588.0823581848285,
+      "after": 4654.5366583184
+    }
+  },
+  "Seasonal autoregression/2012-12-31": {
+    "total": 2696.8902503399045,
+    "usual": 5272.014312021602,
+    "holiday": 0.0,
+    "history": -2575.124061681697,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 269.3758980702834,
+        "usual": 533.0005497718112,
+        "holiday": 0.0,
+        "history": -263.62465170152774,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 241.51447264428916,
+        "usual": 493.3201759609684,
+        "holiday": 0.0,
+        "history": -251.80570331667926,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 236.29954161059604,
+        "usual": 553.0420030417271,
+        "holiday": 0.0,
+        "history": -316.742461431131,
+        "usual_rank": 1,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-24",
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 2696.8902503399045,
+      "after": 5272.014312021602
+    }
+  },
+  "Gradient boosting/2012-12-04": {
+    "total": 5064.649755074297,
+    "usual": 5028.072119209633,
+    "holiday": 0.0,
+    "history": 36.577635864663876,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 634.3527064277706,
+        "usual": 580.0174038437057,
+        "holiday": 0.0,
+        "history": 54.33530258406495,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 632.2479814049613,
+        "usual": 603.723931052326,
+        "holiday": 0.0,
+        "history": 28.5240503526353,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 587.5309787169109,
+        "usual": 541.4759298382186,
+        "holiday": 0.0,
+        "history": 46.05504887869233,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16",
+      "2012-10-09"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 5064.649755074297,
+      "after": 5028.072119209633
+    }
+  },
+  "Gradient boosting/2012-12-05": {
+    "total": 4866.720227041282,
+    "usual": 5568.338712860573,
+    "holiday": 0.0,
+    "history": -701.6184858192908,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 610.3677367683757,
+        "usual": 607.3425448199029,
+        "holiday": 0.0,
+        "history": 3.025191948472866,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 486.84742603452406,
+        "usual": 645.6862029189523,
+        "holiday": 0.0,
+        "history": -158.83877688442823,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 483.25722638398054,
+        "usual": 600.8231877473327,
+        "holiday": 0.0,
+        "history": -117.56596136335213,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17",
+      "2012-10-10"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4866.720227041282,
+      "after": 5568.338712860573
+    }
+  },
+  "Gradient boosting/2012-12-06": {
+    "total": 4682.121354952867,
+    "usual": 5994.8691333445395,
+    "holiday": 0.0,
+    "history": -1312.747778391672,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 588.9019889244236,
+        "usual": 684.6754611127668,
+        "holiday": 0.0,
+        "history": -95.77347218834325,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 463.8038515833105,
+        "usual": 650.7944034194841,
+        "holiday": 0.0,
+        "history": -186.99055183617355,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 452.19216771522093,
+        "usual": 680.651309491549,
+        "holiday": 0.0,
+        "history": -228.45914177632807,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18",
+      "2012-10-11"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4682.121354952867,
+      "after": 5994.8691333445395
+    }
+  },
+  "Gradient boosting/2012-12-07": {
+    "total": 4930.9267541621175,
+    "usual": 5769.6032616023895,
+    "holiday": 0.0,
+    "history": -838.6765074402723,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 652.1417126827206,
+        "usual": 597.4833068844257,
+        "holiday": 0.0,
+        "history": 54.65840579829489,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 454.70744347079153,
+        "usual": 611.9653368548073,
+        "holiday": 0.0,
+        "history": -157.2578933840158,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 430.02068769680545,
+        "usual": 526.4809980936519,
+        "holiday": 0.0,
+        "history": -96.46031039684647,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19",
+      "2012-10-12"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4930.9267541621175,
+      "after": 5769.6032616023895
+    }
+  },
+  "Gradient boosting/2012-12-08": {
+    "total": 4325.346181409536,
+    "usual": 5770.160687750241,
+    "holiday": 0.0,
+    "history": -1444.8145063407046,
+    "peaks": [
+      {
+        "hour": 15,
+        "forecast": 390.2087027050337,
+        "usual": 492.2397220578803,
+        "holiday": 0.0,
+        "history": -102.03101935284656,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 386.9789501380867,
+        "usual": 517.8389400207434,
+        "holiday": 0.0,
+        "history": -130.8599898826567,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 386.0544303578326,
+        "usual": 492.82235655108434,
+        "holiday": 0.0,
+        "history": -106.76792619325175,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20",
+      "2012-10-13"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4325.346181409536,
+      "after": 5770.160687750241
+    }
+  },
+  "Gradient boosting/2012-12-09": {
+    "total": 4001.8534226109286,
+    "usual": 4899.576869012445,
+    "holiday": 0.0,
+    "history": -897.7234464015162,
+    "peaks": [
+      {
+        "hour": 14,
+        "forecast": 436.8753535988625,
+        "usual": 456.5962311757301,
+        "holiday": 0.0,
+        "history": -19.720877576867622,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 12,
+        "forecast": 419.33584362866065,
+        "usual": 451.0734088151254,
+        "holiday": 0.0,
+        "history": -31.737565186464735,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 392.156504026,
+        "usual": 469.46363654673564,
+        "holiday": 0.0,
+        "history": -77.30713252073565,
+        "usual_rank": 1,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21",
+      "2012-10-14"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4001.8534226109286,
+      "after": 4899.576869012445
+    }
+  },
+  "Gradient boosting/2012-12-10": {
+    "total": 4972.241947182055,
+    "usual": 5586.866148393934,
+    "holiday": 0.0,
+    "history": -614.6242012118796,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 601.3814681072694,
+        "usual": 636.8121833075642,
+        "holiday": 0.0,
+        "history": -35.4307152002948,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 536.6743687664081,
+        "usual": 585.4835876384034,
+        "holiday": 0.0,
+        "history": -48.80921887199531,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 521.0913564222406,
+        "usual": 531.0441077647249,
+        "holiday": 0.0,
+        "history": -9.952751342484362,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22",
+      "2012-10-15"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4972.241947182055,
+      "after": 5586.866148393934
+    }
+  },
+  "Gradient boosting/2012-12-11": {
+    "total": 4856.751252979021,
+    "usual": 4952.884981038721,
+    "holiday": 0.0,
+    "history": -96.13372805970013,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 596.893449609454,
+        "usual": 582.3958837126133,
+        "holiday": 0.0,
+        "history": 14.497565896840683,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 593.5516177923419,
+        "usual": 600.290668367661,
+        "holiday": 0.0,
+        "history": -6.739050575319197,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 580.5088500335668,
+        "usual": 539.874746360766,
+        "holiday": 0.0,
+        "history": 40.634103672800734,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23",
+      "2012-10-16"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4856.751252979021,
+      "after": 4952.884981038721
+    }
+  },
+  "Gradient boosting/2012-12-12": {
+    "total": 4812.952473899876,
+    "usual": 5378.708603392966,
+    "holiday": 0.0,
+    "history": -565.7561294930908,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 657.7687264677462,
+        "usual": 590.8893182796944,
+        "holiday": 0.0,
+        "history": 66.8794081880518,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 479.3115536641815,
+        "usual": 620.2228387530797,
+        "holiday": 0.0,
+        "history": -140.91128508889824,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 477.3355849066408,
+        "usual": 570.9722428419566,
+        "holiday": 0.0,
+        "history": -93.63665793531578,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24",
+      "2012-10-17"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4812.952473899876,
+      "after": 5378.708603392966
+    }
+  },
+  "Gradient boosting/2012-12-13": {
+    "total": 4581.353890406177,
+    "usual": 5699.620597447212,
+    "holiday": 0.0,
+    "history": -1118.2667070410353,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 581.6328847587217,
+        "usual": 663.1308379805505,
+        "holiday": 0.0,
+        "history": -81.49795322182877,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 475.5786126216875,
+        "usual": 632.577207809348,
+        "holiday": 0.0,
+        "history": -156.9985951876605,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 467.8363000705254,
+        "usual": 611.8409373541357,
+        "holiday": 0.0,
+        "history": -144.0046372836103,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25",
+      "2012-10-18"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4581.353890406177,
+      "after": 5699.620597447212
+    }
+  },
+  "Gradient boosting/2012-12-14": {
+    "total": 4689.8721070748325,
+    "usual": 5553.834591950516,
+    "holiday": 0.0,
+    "history": -863.9624848756841,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 587.1651914602966,
+        "usual": 602.0159851549996,
+        "holiday": 0.0,
+        "history": -14.850793694703043,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 457.8319623121357,
+        "usual": 578.7500418453083,
+        "holiday": 0.0,
+        "history": -120.91807953317254,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 407.2670939763722,
+        "usual": 501.3200650504341,
+        "holiday": 0.0,
+        "history": -94.05297107406187,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26",
+      "2012-10-19"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4689.8721070748325,
+      "after": 5553.834591950516
+    }
+  },
+  "Gradient boosting/2012-12-15": {
+    "total": 4284.35515462495,
+    "usual": 5486.87028369103,
+    "holiday": 0.0,
+    "history": -1202.5151290660797,
+    "peaks": [
+      {
+        "hour": 13,
+        "forecast": 402.0545138464437,
+        "usual": 495.693463519122,
+        "holiday": 0.0,
+        "history": -93.63894967267834,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 384.7291247321979,
+        "usual": 458.1882682640409,
+        "holiday": 0.0,
+        "history": -73.45914353184304,
+        "usual_rank": 5,
+        "source": ""
+      },
+      {
+        "hour": 14,
+        "forecast": 381.9477130087297,
+        "usual": 478.86877179451363,
+        "holiday": 0.0,
+        "history": -96.92105878578394,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27",
+      "2012-10-20"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4284.35515462495,
+      "after": 5486.87028369103
+    }
+  },
+  "Gradient boosting/2012-12-16": {
+    "total": 3408.4798738723985,
+    "usual": 4656.368978877433,
+    "holiday": 0.0,
+    "history": -1247.8891050050343,
+    "peaks": [
+      {
+        "hour": 15,
+        "forecast": 312.8444309088629,
+        "usual": 429.0461240467274,
+        "holiday": 0.0,
+        "history": -116.20169313786454,
+        "usual_rank": 4,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 308.58935713585674,
+        "usual": 445.97940431295626,
+        "holiday": 0.0,
+        "history": -137.39004717709952,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 12,
+        "forecast": 308.4861439740543,
+        "usual": 435.0401371855115,
+        "holiday": 0.0,
+        "history": -126.55399321145723,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28",
+      "2012-10-21"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3408.4798738723985,
+      "after": 4656.368978877433
+    }
+  },
+  "Gradient boosting/2012-12-17": {
+    "total": 4975.031116367965,
+    "usual": 5394.953617230149,
+    "holiday": 0.0,
+    "history": -419.9225008621835,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 561.6866715474431,
+        "usual": 618.981951668211,
+        "holiday": 0.0,
+        "history": -57.29528012076787,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 541.7889900063512,
+        "usual": 570.3686800637344,
+        "holiday": 0.0,
+        "history": -28.579690057383118,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 506.04728503069623,
+        "usual": 521.6871079963985,
+        "holiday": 0.0,
+        "history": -15.639822965702251,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29",
+      "2012-10-22"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4975.031116367965,
+      "after": 5394.953617230149
+    }
+  },
+  "Gradient boosting/2012-12-18": {
+    "total": 4880.333480396741,
+    "usual": 4881.0555468396515,
+    "holiday": 0.0,
+    "history": -0.7220664429101333,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 641.1124907392069,
+        "usual": 564.732608759459,
+        "holiday": 0.0,
+        "history": 76.37988197974789,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 557.5812603830094,
+        "usual": 588.3789019170565,
+        "holiday": 0.0,
+        "history": -30.797641534047102,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 546.8529092359493,
+        "usual": 532.0140459652574,
+        "holiday": 0.0,
+        "history": 14.838863270691832,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30",
+      "2012-10-23"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4880.333480396741,
+      "after": 4881.0555468396515
+    }
+  },
+  "Gradient boosting/2012-12-19": {
+    "total": 4881.8472695798655,
+    "usual": 5162.349045348901,
+    "holiday": 0.0,
+    "history": -280.50177576903616,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 639.7277981968016,
+        "usual": 580.660051820619,
+        "holiday": 0.0,
+        "history": 59.06774637618264,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 499.1690191881605,
+        "usual": 577.896823120861,
+        "holiday": 0.0,
+        "history": -78.72780393270045,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 467.5302353881485,
+        "usual": 541.2244288346456,
+        "holiday": 0.0,
+        "history": -73.69419344649702,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31",
+      "2012-10-24"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4881.8472695798655,
+      "after": 5162.349045348901
+    }
+  },
+  "Gradient boosting/2012-12-20": {
+    "total": 4606.569990762211,
+    "usual": 5424.6567511025505,
+    "holiday": 0.0,
+    "history": -818.0867603403397,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 564.3800078051208,
+        "usual": 638.8497834735208,
+        "holiday": 0.0,
+        "history": -74.46977566839996,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 495.7134905294616,
+        "usual": 595.31799768905,
+        "holiday": 0.0,
+        "history": -99.60450715958842,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 464.8127637371671,
+        "usual": 575.1922300934004,
+        "holiday": 0.0,
+        "history": -110.37946635623337,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01",
+      "2012-10-25"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4606.569990762211,
+      "after": 5424.6567511025505
+    }
+  },
+  "Gradient boosting/2012-12-21": {
+    "total": 4258.934233617263,
+    "usual": 5335.7149241654715,
+    "holiday": 0.0,
+    "history": -1076.7806905482084,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 443.5117225829137,
+        "usual": 551.0764066992181,
+        "holiday": 0.0,
+        "history": -107.56468411630436,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 413.142462926288,
+        "usual": 595.4546176935996,
+        "holiday": 0.0,
+        "history": -182.31215476731165,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 377.24123840414074,
+        "usual": 483.5778310062141,
+        "holiday": 0.0,
+        "history": -106.33659260207338,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02",
+      "2012-10-26"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4258.934233617263,
+      "after": 5335.7149241654715
+    }
+  },
+  "Gradient boosting/2012-12-22": {
+    "total": 3975.4533379944023,
+    "usual": 5249.698145334261,
+    "holiday": 0.0,
+    "history": -1274.2448073398589,
+    "peaks": [
+      {
+        "hour": 15,
+        "forecast": 384.80828573402914,
+        "usual": 462.9158616568222,
+        "holiday": 0.0,
+        "history": -78.10757592279305,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 378.4475526749327,
+        "usual": 480.08162332699527,
+        "holiday": 0.0,
+        "history": -101.63407065206258,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 12,
+        "forecast": 371.34990085557064,
+        "usual": 451.07824272004535,
+        "holiday": 0.0,
+        "history": -79.72834186447471,
+        "usual_rank": 4,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03",
+      "2012-10-27"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3975.4533379944023,
+      "after": 5249.698145334261
+    }
+  },
+  "Gradient boosting/2012-12-23": {
+    "total": 2603.2986238214908,
+    "usual": 4325.69394498687,
+    "holiday": 0.0,
+    "history": -1722.3953211653788,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 266.2633051743666,
+        "usual": 401.88527368783036,
+        "holiday": 0.0,
+        "history": -135.62196851346374,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 262.5317597849322,
+        "usual": 416.6045436354888,
+        "holiday": 0.0,
+        "history": -154.07278385055662,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 255.9916411709204,
+        "usual": 357.6683354339606,
+        "holiday": 0.0,
+        "history": -101.67669426304019,
+        "usual_rank": 5,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04",
+      "2012-10-28"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 2603.2986238214908,
+      "after": 4325.69394498687
+    }
+  },
+  "Gradient boosting/2012-12-24": {
+    "total": 4330.9740944536225,
+    "usual": 5231.3485253025665,
+    "holiday": 0.0,
+    "history": -900.3744308489446,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 498.1469233901852,
+        "usual": 596.9408938109613,
+        "holiday": 0.0,
+        "history": -98.79397042077608,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 479.79985665380093,
+        "usual": 521.4026490461534,
+        "holiday": 0.0,
+        "history": -41.60279239235251,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 477.2153547799348,
+        "usual": 556.5133965812435,
+        "holiday": 0.0,
+        "history": -79.29804180130867,
+        "usual_rank": 2,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05",
+      "2012-10-29"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4330.9740944536225,
+      "after": 5231.3485253025665
+    }
+  },
+  "Gradient boosting/2012-12-25": {
+    "total": 2576.2719441346726,
+    "usual": 4750.336326441728,
+    "holiday": -1077.9448407349778,
+    "history": -1096.1195415720767,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 305.9333766330598,
+        "usual": 564.8114796944252,
+        "holiday": -183.9429417011464,
+        "history": -74.93516136021898,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 9,
+        "forecast": 202.56523410517795,
+        "usual": 259.28635036532614,
+        "holiday": -44.2905184504705,
+        "history": -12.430597809677693,
+        "usual_rank": 7,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 186.5304362446748,
+        "usual": 314.7463710209017,
+        "holiday": -76.39278199156846,
+        "history": -51.82315278465842,
+        "usual_rank": 6,
+        "source": ""
+      }
+    ],
+    "warnings": [
+      "Holiday timing is less reliable. The fitting period contained 11 holiday dates."
+    ],
+    "donors": [
+      "2012-12-18",
+      "2012-12-11",
+      "2012-12-04",
+      "2012-11-27",
+      "2012-11-20",
+      "2012-11-13",
+      "2012-11-06",
+      "2012-10-30"
+    ],
+    "check": {
+      "change": "Treat the date as an ordinary working day",
+      "before": 2576.2719441346726,
+      "after": 3974.39838520127
+    }
+  },
+  "Gradient boosting/2012-12-26": {
+    "total": 3815.077504366279,
+    "usual": 4958.045695236947,
+    "holiday": 0.0,
+    "history": -1142.968190870668,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 415.20729337445664,
+        "usual": 571.9263219942105,
+        "holiday": 0.0,
+        "history": -156.71902861975389,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 392.6853244003862,
+        "usual": 538.3065654251072,
+        "holiday": 0.0,
+        "history": -145.62124102472103,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 389.2757560325184,
+        "usual": 508.9137460669089,
+        "holiday": 0.0,
+        "history": -119.6379900343905,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-19",
+      "2012-12-12",
+      "2012-12-05",
+      "2012-11-28",
+      "2012-11-21",
+      "2012-11-14",
+      "2012-11-07",
+      "2012-10-31"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3815.077504366279,
+      "after": 4958.045695236947
+    }
+  },
+  "Gradient boosting/2012-12-27": {
+    "total": 3562.461407767096,
+    "usual": 5141.450472856668,
+    "holiday": 0.0,
+    "history": -1578.9890650895718,
+    "peaks": [
+      {
+        "hour": 8,
+        "forecast": 424.64640287752616,
+        "usual": 621.7346373088005,
+        "holiday": 0.0,
+        "history": -197.08823443127437,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 17,
+        "forecast": 391.381829239329,
+        "usual": 550.0765403100859,
+        "holiday": 0.0,
+        "history": -158.69471107075685,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 345.3868420776905,
+        "usual": 531.4555493813309,
+        "holiday": 0.0,
+        "history": -186.0687073036404,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-20",
+      "2012-12-13",
+      "2012-12-06",
+      "2012-11-29",
+      "2012-11-15",
+      "2012-11-08",
+      "2012-11-01"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 3562.461407767096,
+      "after": 5141.450472856668
+    }
+  },
+  "Gradient boosting/2012-12-28": {
+    "total": 4085.1674540437166,
+    "usual": 5051.588363555235,
+    "holiday": 0.0,
+    "history": -966.4209095115193,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 478.5318220533166,
+        "usual": 512.0960486593482,
+        "holiday": 0.0,
+        "history": -33.56422660603158,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 455.2925658827403,
+        "usual": 567.9120548137876,
+        "holiday": 0.0,
+        "history": -112.61948893104727,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 382.7557930327022,
+        "usual": 444.48668319411337,
+        "holiday": 0.0,
+        "history": -61.730890161411196,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-21",
+      "2012-12-14",
+      "2012-12-07",
+      "2012-11-30",
+      "2012-11-23",
+      "2012-11-16",
+      "2012-11-09",
+      "2012-11-02"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4085.1674540437166,
+      "after": 5051.588363555235
+    }
+  },
+  "Gradient boosting/2012-12-29": {
+    "total": 4051.6346566637203,
+    "usual": 4930.44942337668,
+    "holiday": 0.0,
+    "history": -878.8147667129601,
+    "peaks": [
+      {
+        "hour": 14,
+        "forecast": 386.8010693201193,
+        "usual": 439.9335224937215,
+        "holiday": 0.0,
+        "history": -53.13245317360219,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 12,
+        "forecast": 375.0652103256573,
+        "usual": 424.5033661482379,
+        "holiday": 0.0,
+        "history": -49.4381558225806,
+        "usual_rank": 4,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 375.0652103256573,
+        "usual": 458.23987293863206,
+        "holiday": 0.0,
+        "history": -83.17466261297477,
+        "usual_rank": 1,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-22",
+      "2012-12-15",
+      "2012-12-08",
+      "2012-12-01",
+      "2012-11-24",
+      "2012-11-17",
+      "2012-11-10",
+      "2012-11-03"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4051.6346566637203,
+      "after": 4930.44942337668
+    }
+  },
+  "Gradient boosting/2012-12-30": {
+    "total": 2617.2051520547975,
+    "usual": 3999.668788539609,
+    "holiday": 0.0,
+    "history": -1382.4636364848118,
+    "peaks": [
+      {
+        "hour": 12,
+        "forecast": 274.891922948817,
+        "usual": 375.75912665035,
+        "holiday": 0.0,
+        "history": -100.86720370153301,
+        "usual_rank": 3,
+        "source": ""
+      },
+      {
+        "hour": 16,
+        "forecast": 270.5741148057702,
+        "usual": 342.53134597366204,
+        "holiday": 0.0,
+        "history": -71.95723116789185,
+        "usual_rank": 5,
+        "source": ""
+      },
+      {
+        "hour": 13,
+        "forecast": 260.9617873491224,
+        "usual": 389.915033128352,
+        "holiday": 0.0,
+        "history": -128.95324577922958,
+        "usual_rank": 1,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-23",
+      "2012-12-16",
+      "2012-12-09",
+      "2012-12-02",
+      "2012-11-25",
+      "2012-11-18",
+      "2012-11-11",
+      "2012-11-04"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 2617.2051520547975,
+      "after": 3999.668788539609
+    }
+  },
+  "Gradient boosting/2012-12-31": {
+    "total": 4011.552143277353,
+    "usual": 5010.480143937586,
+    "holiday": 0.0,
+    "history": -998.9280006602327,
+    "peaks": [
+      {
+        "hour": 17,
+        "forecast": 473.7600241679442,
+        "usual": 565.9348750341502,
+        "holiday": 0.0,
+        "history": -92.17485086620599,
+        "usual_rank": 1,
+        "source": ""
+      },
+      {
+        "hour": 8,
+        "forecast": 470.2774471435111,
+        "usual": 529.2152180139939,
+        "holiday": 0.0,
+        "history": -58.93777087048278,
+        "usual_rank": 2,
+        "source": ""
+      },
+      {
+        "hour": 18,
+        "forecast": 436.5980810175483,
+        "usual": 508.2148778059396,
+        "holiday": 0.0,
+        "history": -71.6167967883913,
+        "usual_rank": 3,
+        "source": ""
+      }
+    ],
+    "warnings": [],
+    "donors": [
+      "2012-12-24",
+      "2012-12-17",
+      "2012-12-10",
+      "2012-12-03",
+      "2012-11-26",
+      "2012-11-19",
+      "2012-11-05"
+    ],
+    "check": {
+      "change": "Use the earlier comparable days\u2019 rental histories",
+      "before": 4011.552143277353,
+      "after": 5010.480143937586
+    }
+  }
+}
