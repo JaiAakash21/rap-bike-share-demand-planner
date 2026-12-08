@@ -1,8 +1,8 @@
 # Bike Share Shift Planner
 
-A Washington, D.C. shift supervisor can pick a date, inspect tomorrow's expected rental peaks, and choose when to begin preparation. The app explains each forecast with values produced by the selected model. The runnable demo includes the December 2012 replay and an optional current station inventory view.
+At midnight, this app forecasts hourly bike rentals across Washington, D.C. for the next 24 hours. A shift supervisor can see the three busiest hours, why the model expects them, and when to start preparing. For example, an 8 a.m. peak with one hour of crew lead time means preparation starts at 7 a.m.
 
-[Watch the narrated screen recording](demo/walkthrough.mp4) · [Read the explanation method](explanation-method.md)
+**[Bike Share Shift Planner Demonstration](demo/walkthrough.mp4)** (3:34) · [How the app explains its forecasts](explanation-method.md)
 
 ## Run locally
 
@@ -14,7 +14,14 @@ python -m venv .venv
 .venv\Scripts\python -m streamlit run app.py
 ```
 
-The bundled results and source CSV let the historical replay work offline after installation. Choose **December 5** for an ordinary Wednesday, switch to **Last week** to inspect the copied count, then select **December 25** and open **Check the explanation**. Crew lead time changes the prepare-by recommendations. **Live stations** fetches current GBFS bike and dock counts on request and displays the reporting timestamp. The recording uses synthesized English narration over the running app.
+After installation, the forecast replay works offline using the included results.
+
+## Try the planner
+
+1. Open **Forecast replay**, choose **December 5, 2012**, and select **Gradient boosting**. The green line shows the midnight forecast. The brown line shows recorded rentals.
+2. Change **Crew lead time** to see when preparation should begin. Switch to **Last week** to see the historical count behind each predicted peak.
+3. Select **December 25** and switch back to boosting. Open **Check the explanation** to see how the forecast changes when the model treats Christmas as an ordinary working day.
+4. Open **Model comparison** for accuracy, runtime, and tuning results. Open **Live stations** for current bike and dock availability. This optional view needs an internet connection.
 
 ## Reproduce and verify
 
@@ -35,7 +42,9 @@ We compared last week's value, an ordinary least squares seasonal autoregression
 
 With a 365-day window and depth 3, extended history reduced validation MAE from **66.16 to 50.03**. Raising depth to 6 with the same window and history gave **51.60**. Shortening the window to 180 days at depth 3 gave **51.59**, with marginally lower validation RMSE. We selected 365 days, depth 3 and extended history before December evaluation. Boosting costs a few more CPU seconds than the transparent weekly lookup while producing lower error. Its model-rerun explanations make that additional complexity inspectable.
 
-## Final December results
+## How accurate was the forecast?
+
+MAE is the average size of an hourly forecast error, measured in rentals. RMSE gives more weight to large misses. Lower values are better for both.
 
 | Model | Hourly MAE | Hourly RMSE | Actual busiest hour in forecast top three | Fit and direct forecast time |
 |---|---:|---:|---:|---:|
