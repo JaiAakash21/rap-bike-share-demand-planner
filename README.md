@@ -1,5 +1,7 @@
 # Bike Share Shift Planner
 
+[Open the live planner](https://rap-bike-share-shift-planner.streamlit.app/)
+
 At midnight, this app forecasts hourly bike rentals across Washington, D.C. for the next 24 hours. A shift supervisor can see the three busiest hours, why the model expects them, and when to start preparing. For example, an 8 a.m. peak with one hour of crew lead time means preparation starts at 7 a.m.
 
 **[Bike Share Shift Planner Demonstration](demo/walkthrough.mp4)** (3:34) · [How the app explains its forecasts](explanation-method.md)
